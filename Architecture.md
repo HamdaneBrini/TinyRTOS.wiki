@@ -1,5 +1,3 @@
-# Architecture
-
 TinyRTOS separates application execution, privileged kernel services,
 architecture-specific mechanisms, and hardware drivers.
 
